@@ -1,26 +1,26 @@
-# replay1214 complete source export (rust-v0.177.4 replay).
+# replay1790 complete source export (rust-v0.179.0 replay).
 # The immutable source identity is the final product/gate commit. This manifest
 # lives in a later evidence-only commit so it cannot claim the commit that
 # contains itself.
 schema: cwf/replay-series/v2
 kind: replay_series
-series: replay1214
+series: replay1790
 upstream: openai/codex
-upstream_tag: rust-v0.177.4
-official_tag_object: 14cc20e95e9a22439fdd9a5ae1a52a6b3269263e
-peeled_base_commit: 50c90d2e9294930c2a5ee77eb106498f1e2a096e
-source_commit: 01e6c3ed04179dbb5fffcb8ec34d9e2601ecb650
-source_tree: 32640c42631167d8e9dd8ac49a31ba635cba94e6
-expected_release_tree: 32640c42631167d8e9dd8ac49a31ba635cba94e6
+upstream_tag: rust-v0.179.0
+official_tag_object: d87013953bd3d917a546894a1c92ad5926d7f200
+peeled_base_commit: def35dcf1e9d26e96d542cbe87d9db15d088cb6b
+source_commit: 91187907bc03f0b80569df93fdf6d89106b1abc5
+source_tree: 71537363e1ec6a0280653edb2b7b12c7331e81b6
+expected_release_tree: 71537363e1ec6a0280653edb2b7b12c7331e81b6
 series_entries: 0
-cargo_lock_sha256: 3d90f665cd91ee5ca7d3ffaaa12071e8afaf416f8c26001d62411876a4a91bbd
-upstream_cargo_lock_sha256: 0cc3dc3dd8dd7a0941d6b8412ce6f915186345ee171011d92cc0a035a43ae6ab
-module_bazel_lock_sha256: 5258f8c28d96bf04e4eff7f5291bd764df17d84e316466ba85a607bdce3735a6
+cargo_lock_sha256: 3ea666975ce684f5f79001970efefdf4576b39561b3acabf8371acba1ae637b6
+upstream_cargo_lock_sha256: af88d7ec5244c6ccd3f183a347b168540f8d902291fb26b58e24ca347079a18d
+module_bazel_lock_sha256: c8220eb462edcee8c5eb9c1fb1fdbe72215e0a57972ec62e4cb95c2afe7ddf50
 v8_archive_sha256_x86_64-unknown-linux-gnu: b3b490f2aa809eda7f6ac727f851fb00ce8355be72827577cfaac28c7137dbcd
 v8_archive_sha256_aarch64-unknown-linux-gnu: 1054464a623006cdf5e25ae20877002bf3edb9a2c2f3e64f44a8714742b15e87
 artifact_identity: external_receipt
 review_identity: gate_runtime
-release_id: ctd-rust-v0.177.4-r1
-release_tag: transportd/ctd-rust-v0.177.4-r1
+release_id: ctd-rust-v0.179.0-r1
+release_tag: transportd/ctd-rust-v0.179.0-r1
 release_status: unapproved
 patches: []
